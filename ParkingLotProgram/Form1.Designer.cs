@@ -38,7 +38,7 @@
             this.mainTitle.AutoSize = true;
             this.mainTitle.Font = new System.Drawing.Font("Arial", 24F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.mainTitle.ForeColor = System.Drawing.SystemColors.ControlLightLight;
-            this.mainTitle.Location = new System.Drawing.Point(40, 38);
+            this.mainTitle.Location = new System.Drawing.Point(135, 102);
             this.mainTitle.Name = "mainTitle";
             this.mainTitle.Size = new System.Drawing.Size(503, 45);
             this.mainTitle.TabIndex = 0;
@@ -57,7 +57,6 @@
             this.newDataBtn.TabIndex = 1;
             this.newDataBtn.Text = "Add new data";
             this.newDataBtn.UseVisualStyleBackColor = false;
-            this.newDataBtn.Visible = false;
             this.newDataBtn.Click += new System.EventHandler(this.button1_Click);
             // 
             // existingDataBtn
@@ -71,7 +70,6 @@
             this.existingDataBtn.TabIndex = 2;
             this.existingDataBtn.Text = "View existing data";
             this.existingDataBtn.UseVisualStyleBackColor = false;
-            this.existingDataBtn.Visible = false;
             // 
             // Form1
             // 
